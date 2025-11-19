@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ColorsAI - Diseñador de Interfaz</title>
+    <link rel="shortcut icon" href="/public/src/img/AI Colors.png" type="image/x-icon">
+    <script src="/socket.io/socket.io.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-container">
+        
+        <header class="chat-header">
+            <img src="src/img/AI_Colors-removebg-preview.png" alt="ColorsAI Logo" class="logo">
+            <h1>ColorsAI</h1>
+        </header>
+
+        <div id="chatWindow" class="chat-window">
+            <div class="initial-message">
+                <h2>Asistente para diseño de interfaces</h2>
+                <p>Pregunta sobre colores o diseño para tu web:</p>
+            </div>
+            </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" 
+                   placeholder="Ej. Dame los colores para la página web de una panadería tradicional" 
+                   onkeydown="if (event.key === 'Enter') sendQuery()">
+            <button onclick="sendQuery()" id="sendButton" title="Enviar Consulta">
+                <i class="send-icon">➤</i>
+            </button>
+        </div>
+
+        <div id="status" class="status-indicator"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

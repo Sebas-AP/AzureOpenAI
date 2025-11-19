@@ -1,0 +1,102 @@
+/* styles.css */
+
+/* Reset básico */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7; /* Color de fondo exterior */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor principal del chat (simula el "teléfono") */
+.main-container {
+    width: 100%;
+    max-width: 800px; /* Tamaño típico de una ventana de chat */
+    height: 100vh;
+    min-height: 500px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    /* Simulación del borde degradado de la imagen */
+    border: 3px solid transparent; 
+    background-clip: padding-box, border-box;
+    background-origin: padding-box, border-box;
+    /* Ajusta este degradado para igualar el de la imagen */
+    border-image: linear-gradient(to right, #ff9900, #ff0077, #00d4ff) 1; 
+}
+
+/* Encabezado */
+.chat-header {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+.chat-header h1 {
+    font-size: 1.5em;
+    margin-left: 10px;
+}
+.logo {
+    width: 30px; /* Ajusta el tamaño del logo */
+    height: 30px;
+}
+
+/* Ventana de Mensajes */
+.chat-window {
+    flex-grow: 1; /* Ocupa el espacio central disponible */
+    padding: 20px;
+    overflow-y: auto; /* Permite el desplazamiento vertical */
+}
+
+/* Estilo para los mensajes (Esto es CRUCIAL para el diseño de chat) */
+.message {
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+.user-message {
+    background-color: #007bff; /* Color azul para mensajes del usuario */
+    color: white;
+    margin-left: auto; /* Alinea a la derecha */
+}
+.server-message {
+    background-color: #f1f0f0; /* Color gris claro para respuestas del servidor */
+    color: #333;
+    margin-right: auto; /* Alinea a la izquierda */
+}
+
+/* Área de Entrada */
+.input-area {
+    display: flex;
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+}
+.input-area input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    margin-right: 10px;
+    font-size: 1em;
+}
+.input-area button {
+    background-color: #00aaff; /* El color azul del botón de enviar en la imagen */
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2em;
+}
